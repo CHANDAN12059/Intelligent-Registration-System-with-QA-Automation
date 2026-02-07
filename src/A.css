@@ -1,0 +1,42 @@
+.form-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+  }
+  
+  .form-card {
+    max-width: 1000px;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  }
+  
+  .form-card .card-body {
+    padding: 2.5rem;
+  }
+  
+  .form-card label {
+    font-weight: 500;
+  }
+  
+  .form-control:focus,
+  .form-select:focus {
+    border-color: #764ba2;
+    box-shadow: 0 0 0 0.15rem rgba(118, 75, 162, 0.25);
+  }
+  
+  small {
+    display: block;
+    margin-top: 4px;
+  }
+  
+  button.btn-primary {
+    border-radius: 30px;
+    font-weight: 600;
+  }
+  
+  @media (max-width: 576px) {
+    .form-card .card-body {
+      padding: 1.5rem;
+    }
+  }
+  
